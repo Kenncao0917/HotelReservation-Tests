@@ -1,0 +1,12 @@
+{
+  "BaseUrl": "http://localhost:5080",
+  "ManagerUser": "manager",
+  "ManagerPassword": "your-manager-password",
+  "ReceptionUser": "reception",
+  "ReceptionPassword": "your-reception-password",
+  "BrowserChannel": "msedge",
+  "Headless": false,
+  "SlowMo": 200,
+  "InputDocument": "TESTQUA_Hotel_Reservation_Test_Plan_Checkpoint1.docx",
+  "OutputDocument": "TESTQUA_Hotel_Reservation_Test_Plan_FINAL.docx"
+}
